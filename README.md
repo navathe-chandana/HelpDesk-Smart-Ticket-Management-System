@@ -269,6 +269,25 @@ Protected endpoints require a valid JWT access token.
 - Automated ticket prioritization.
 - Improved authentication using secure HttpOnly cookies and refresh tokens.
 
+## CodeZero Development Activities
+
+CodeZero was used during development to explore the repository, review security implementation, and analyze application workflows.
+
+### Activity 1: Repository Exploration and Security Validation
+Explored the project architecture, authentication flow, database models, API structure, and existing security controls.
+
+[View Activity 1 Report](code0-evidence/activity-1-repository-exploration/activity-report.md)
+
+### Activity 2: Security Audit
+Reviewed authentication, authorization, JWT handling, input validation, and potential security risks.
+
+[View Activity 2 Report](code0-evidence/activity-2-security-audit/activity-report.md)
+
+### Activity 3: Ticket Workflow and Edge-Case Analysis
+Analyzed customer, admin, and support agent workflows and identified potential ticket-management edge cases.
+
+[View Activity 3 Report](code0-evidence/activity-3-ticket-workflow-analysis/activity-report.md)
+
 ## Author
 
 **Navathe Chandana Priya**

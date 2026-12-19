@@ -63,4 +63,3 @@ This activity helped me understand the existing application structure, trace aut
 Screenshots included:
 - 01-repository-exploration.png
 - 02-security-validation-review.png
-- 03-verified-findings.png
