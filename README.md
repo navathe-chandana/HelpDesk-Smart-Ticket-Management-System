@@ -241,18 +241,26 @@ Protected endpoints require a valid JWT access token.
 
 ## Screenshots
 
-Add actual application screenshots to a `screenshots` folder in the project root and update these links.
+### 1. Login Page
+![Login](screenshots/login.png)
 
-| Screen | Screenshot |
-|---|---|
-| Login | `screenshots/login.png` |
-| Customer Dashboard | `screenshots/customer-dashboard.png` |
-| Ticket Management | `screenshots/tickets.png` |
-| Ticket Details | `screenshots/ticket-details.png` |
-| Admin Dashboard | `screenshots/admin-dashboard.png` |
-| Agent Management | `screenshots/agent-management.png` |
-| User Management | `screenshots/user-management.png` |
+### 2. Customer Dashboard
+![Customer Dashboard](screenshots/dashboard.png)
 
+### 3. Ticket Management
+![Ticket Management](screenshots/tickets.png)
+
+### 4. Ticket Details and Comments
+![Ticket Details](screenshots/ticket-details.png)
+
+### 5. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### 6. Agent Management
+![Agent Management](screenshots/agent-management.png)
+
+### 7. User Management
+![User Management](screenshots/user-management.png)
 ## Future Improvements
 
 - Email notifications for ticket updates.
