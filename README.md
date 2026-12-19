@@ -269,6 +269,16 @@ Protected endpoints require a valid JWT access token.
 - Automated ticket prioritization.
 - Improved authentication using secure HttpOnly cookies and refresh tokens.
 
+## Known Limitations
+
+- JWT access tokens are currently stored in browser localStorage.
+- Token refresh and revocation mechanisms are not implemented.
+- Password reset functionality is not available.
+- Automated unit and integration test suites have not yet been added.
+- Email notifications and ticket attachments are not currently supported.
+
+These limitations represent areas for future development and improvement.
+
 ## CodeZero Development Activities
 
 CodeZero was used during development to explore the repository, review security implementation, and analyze application workflows.
